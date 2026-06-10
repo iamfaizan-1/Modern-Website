@@ -7,7 +7,7 @@ function App() {
     <div>
 
 {/* navbar */}
-<div className="text-2xl bg-primary text-white">
+<div className=" bg-primary text-white">
   <div>
     <Navbar/>
   </div>
