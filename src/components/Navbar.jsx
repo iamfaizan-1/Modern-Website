@@ -38,8 +38,16 @@ function Navbar() {
 
 
 
-</nav>
 
+</nav>
+{/* mobile list */}
+
+<ul className={`${isOpen ? "flex flex-col top-60 bg-gray-500 items-center justify-center gap-5 py-10 transition-all ease-in-out duration-300 " : "hidden"}`}>
+  <li>Home</li>
+  <li>Features</li>
+  <li>Products</li>
+  <li>Clients</li>
+</ul>
 
 
 
