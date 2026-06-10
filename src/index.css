@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme{
+
+--color-primary:#00040f;
+--color-secondary:#00f6ff;
+--color-dimwhite:rgba(255, 255, 255, 0.7);
+
+}
