@@ -36,10 +36,16 @@ function Navbar() {
  </span>
 </div>
 
-
-
 </nav>
 
+
+<ul className={`md:hidden absolute top-[56px]  h-90 gap-5 transtion-tansfrom duration-300 ease-in-out left-0 w-full z-40 flex flex-col items-center justify-center  overflow-hidden bg-black ${isOpen ? "max-h-90 py-3 " : "max-h-0  py-0"} `} >
+     <li>Home</li>
+    <li>Features</li>
+    <li>Products</li>
+    <li>Clients</li>
+
+</ul>
 
 
 
