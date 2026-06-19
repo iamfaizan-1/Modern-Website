@@ -10,7 +10,7 @@ function Navbar() {
 
 
 
-<nav className="py-3 px-6 flex items-center justify-between">
+<nav className="py-3 lg:px-20 md:px-8 px-6 flex items-center justify-between">
 
 {/* logo */}
   <div>
@@ -19,11 +19,11 @@ function Navbar() {
 
   {/*Dekstop list */}
 
-<ul className="md:flex hidden gap-5 ">
-  <li>Home</li>
-  <li>Features</li>
-  <li>Products</li>
-  <li>Clients</li>
+<ul className="md:flex hidden gap-5 text-[14px]">
+  <li className="hover:scale-[1.05] transition-transform ease-in-out duration-300">Home</li>
+  <li className="hover:scale-[1.05] transition-transform ease-in-out duration-300" >Features</li>
+  <li className="hover:scale-[1.05] transition-transform ease-in-out duration-300" >Products</li>
+  <li className="hover:scale-[1.05] transition-transform ease-in-out duration-300" >Clients</li>
 </ul>
 
 {/* button */}

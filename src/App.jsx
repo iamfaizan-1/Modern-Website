@@ -10,6 +10,7 @@ function App() {
 <div className=" bg-primary text-white">
   <div>
     <Navbar/>
+    
   </div>
 </div>
 

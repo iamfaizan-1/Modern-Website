@@ -1,8 +1,52 @@
 import React from 'react'
-
+import discount from "../assets/Discount.svg"
+import Button from './Button'
+import robot from "../assets/robot.png"
 function Hero() {
   return (
-    <div>Hero</div>
+  
+  <section className="bg-primary lg:px-20 md:px-8 px-6 py-10 gap-10  md:py-10 flex md:flex-row flex-col lg:h-screen">
+    {/* content */}
+<div className="flex sm:flex-row flex-col gap-5 items-center w-[100%] md:w-[50%] ">
+  <div className="flex flex-col gap-5">
+  <div className="bg-gradient-to-r md:text-[15px] text-[13px]  from-gray-800 to-gray-900 rounded-[10px] flexRow w-[300px]">
+<img src={discount} alt="" />
+<span className="text-white">20%</span>
+<span className="text-gray-400">DISCOUNT FOR</span>
+<span className="text-white"> 1 MONTH</span>
+
+</div>
+
+<div>
+  <p className="lg:text-[52px] md:text-[40px] text-[25px] font-semibold font-poppins" >
+   <span className="text-white">
+     THE NEXT 
+     </span> <br/>
+     <span  className="bg-gradient-to-r bg-clip-text text-transparent from-secondary to-white">GENERATION</span>
+      <br />
+      <span className="text-white">
+        PAYMENT METHOD
+        </span> 
+  </p>
+</div>
+
+<div>
+  <p className="text-gray-400 md:text-[15px] text-[12px]">
+    Our team experts uses a methodology to identify the credit cards most likely to fit your needs we examin annual percentage rates, annual feex
+  </p>
+</div>
+</div>
+<div >
+  <Button/>
+</div>
+</div>
+
+{/* image */}
+
+<div className="md:w-[50% w-[100%]" >
+  <img className="w-full h-full object-cover" src={robot} width="100%"  alt="" />
+</div>
+    </section>
   )
 }
 
