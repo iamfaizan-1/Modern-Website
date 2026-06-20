@@ -26,8 +26,9 @@ function App() {
 
 <div>
   <div>
-<Billing/>
+
 <Business/>
+<Billing/>
 <Button/>
 <CardDeal/>
 <Clients/>

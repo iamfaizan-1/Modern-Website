@@ -10,7 +10,7 @@ function Navbar() {
 
 
 
-<nav className="py-3 lg:px-20 md:px-8 px-6 flex items-center justify-between">
+<nav className="py-3  md:px-15 px-6 flex items-center justify-between">
 
 {/* logo */}
   <div>

@@ -5,7 +5,7 @@ import robot from "../assets/robot.png"
 function Hero() {
   return (
   
-  <section className="bg-primary lg:px-20 md:px-8 px-6 py-10 gap-10  md:py-10 flex md:flex-row flex-col lg:h-screen">
+  <section className="bg-primary  md:px-15 px-6 py-10 gap-10  md:py-10 flex md:flex-row flex-col ">
     {/* content */}
 <div className="flex sm:flex-row flex-col gap-5 items-center w-[100%] md:w-[50%] ">
   <div className="flex flex-col gap-5">
@@ -43,8 +43,8 @@ function Hero() {
 
 {/* image */}
 
-<div className="md:w-[50% w-[100%]" >
-  <img className="w-full h-full object-cover" src={robot} width="100%"  alt="" />
+<div className="md:w-[50%] w-[100%] flex justify-center items-center" >
+  <img className="w-[90%] h-[90%] object-contain" src={robot} width="100%"  alt="" />
 </div>
     </section>
   )
