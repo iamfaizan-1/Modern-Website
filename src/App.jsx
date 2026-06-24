@@ -30,16 +30,7 @@ function App() {
 <Business/>
 <Billing/>
 <Button/>
-<CardDeal/>
-<Clients/>
-<CTA/>
- <FeedbackCard/>
- <Footer/>
- <GetStarted/>
 
- <Stats/>
- <Testimonial/>
- <FeedbackCard/>
 
 
   </div>
