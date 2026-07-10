@@ -44,7 +44,18 @@ function Hero() {
 {/* image */}
 
 <div className="md:w-[50%] w-[100%] flex justify-center items-center" >
-  <img className="w-[90%] h-[90%] object-contain" src={robot} width="100%"  alt="" />
+  <img className="w-[90%] h-[90%] object-contain relative  z-10" src={robot} width="100%"  alt="" />
+
+
+<div className="absolute z-0 top-0  w-[40%] h-[50%] " style={{
+  background: `rgba(255, 255, 255, 0.8)`,
+  filter:"blur(750px)"
+}}  >
+
+</div>
+
+
+
 </div>
     </section>
   )

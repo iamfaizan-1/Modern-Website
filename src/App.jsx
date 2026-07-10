@@ -22,6 +22,12 @@ function App() {
   </div>
 </div>
 
+<div>
+  <div>
+    <Stats/>
+  </div>
+</div>
+
 
 
 <div>
@@ -29,7 +35,6 @@ function App() {
 
 <Business/>
 <Billing/>
-<Button/>
 
 
 

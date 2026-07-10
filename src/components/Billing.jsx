@@ -4,14 +4,14 @@ import { apple, google } from '../assets'
 import dribble from "../assets/dribble.png"
 function Billing() {
   return (
- <section className="bg-primary grid md:pb-15 md:grid-cols-2 grid-cols-1 md:px-15 px-6">
+ <section className="bg-primary grid md:pb-15 gap-7  md:grid-cols-2 grid-cols-1 md:px-15 px-6">
 
-<div className="md:w-[50%] flex flex-col gap-5">
+<div className=" flex flex-col gap-5">
   <p className="text-2xl text-white font-semibold">
     Last Transaction
   </p>
 
-<div className='flex items-center justify-between '>
+<div className='flex items-center justify-start gap-3 '>
 
 <div className="flex gap-3">
   <div>
@@ -34,7 +34,7 @@ function Billing() {
 
 
 
-<div className='flex items-center justify-between '>
+<div className='flex items-center justify-start gap-3 '>
 
 <div className="flex gap-3">
   <div>
@@ -53,7 +53,7 @@ function Billing() {
 
 </div>
 
-<div className='flex items-center justify-between '>
+<div className='flex items-center justify-start gap-3 '>
 
 <div className="flex gap-3">
   <div 
@@ -81,7 +81,10 @@ function Billing() {
 </div>
 
 
-<div className="flex flex-col gap-5 md:items-start items-center md:w-[50%]">
+
+{/* section 2 */}
+
+<div className="flex flex-col gap-5 md:items-start items-center ">
   <p className="headingSize">
   Easily control your billing & invoicing.
 </p>
