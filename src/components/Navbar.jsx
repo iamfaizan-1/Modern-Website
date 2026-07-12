@@ -1,9 +1,40 @@
 import React, { useState } from 'react'
 import {close, logo, menu} from '../assets'
 import { RxCross2, RxHamburgerMenu } from "react-icons/rx";
+import { useEffect } from "react";
 function Navbar() {
  
  const[isOpen,setIsOpen] = useState(false)
+
+
+
+
+
+useEffect(() => {
+  const handleResize = () => {
+    if (window.innerWidth >= 768) { // lg breakpoint
+      setIsOpen(false);
+    }
+  };
+
+  window.addEventListener("resize", handleResize);
+
+  return () => window.removeEventListener("resize", handleResize);
+}, []);
+
+useEffect(() => {
+  document.body.style.overflow = isOpen ? "hidden" : "auto";
+
+  return () => {
+    document.body.style.overflow = "auto";
+  };
+}, [isOpen]);
+
+
+
+
+
+
   return (
     <div>
 

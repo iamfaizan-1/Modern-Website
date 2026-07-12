@@ -41,6 +41,18 @@ function App() {
   </div>
 </div>
 
+<div>
+  <div>
+    <CardDeal/>
+  </div>
+</div>
+
+
+<div>
+  <div>
+    <FeedbackCard/>
+  </div>
+</div>
 
     </div>
   )

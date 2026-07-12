@@ -16,7 +16,7 @@
 }
 
 @utility section-padding{
-  @apply md:py-20 py-10 md:px-15  px-[20px]
+  @apply md:py-20 py-15 md:px-15  px-[20px]
 }
 
 @utility flexRow{
@@ -38,6 +38,8 @@
     @apply text-white md:text-[15px] text-[14px]
 }
 
-
+@utility paddingX{
+    @apply md:px-15 px-6
+}
 
 

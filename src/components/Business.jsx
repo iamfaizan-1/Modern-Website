@@ -3,11 +3,13 @@ import star from "../assets/Star.svg"
 import shield from "../assets/shield.svg"
 import send from "../assets/send.svg"
 
+
+
 function Business() {
   return (
-    <div className="bg-primary grid md:grid-cols-2 grid-cols-1 section-padding gap-10">
+    <div className="bg-primary grid md:grid-cols-2 grid-cols-1   section-padding gap-10">
 
-<div className="flex flex-col gap-5 md:items-start items-center">
+<div className="flex flex-col gap-5 items-start">
   <p className="headingSize">
   You do the business, we’ll handle the money.
 </p>
@@ -21,7 +23,7 @@ Get started
 
 
 
-<div className="flex flex-col md:gap-10 gap-5">
+<div className="flex flex-col md:gap-10 gap-5 items-start ">
 
 <div className="flex gap-5 justify-center items-center hover:gradient px-4 p-2 rounded-[20px] transition-colors duration-300 ease-in-out">
 <div>
