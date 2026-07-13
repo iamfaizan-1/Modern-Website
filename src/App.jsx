@@ -54,6 +54,21 @@ function App() {
   </div>
 </div>
 
+
+<div>
+  <div>
+    <Testimonial/>
+  </div>
+</div>
+
+
+<div>
+  <div>
+    <CTA/>
+  </div>
+</div>
+
+
     </div>
   )
 }

@@ -15,29 +15,40 @@ function FeedbackCard() {
 
 <div className="md:grid-cols-3 grid sm:grid-cols-2 gap-5  grid-cols-1 paddingX ">
 
-<div className="flex flex-col gap-5 p-5 hover:gradient transition-colors ease-in-out duration-300 rounded-xl mb-7 ">
-  <div >
-    <img src={quotes} alt="" />
+
+
+<div className="relative group rounded-xl mb-7 overflow-hidden">
+
+  {/* Gradient Layer */}
+  <div className="absolute inset-0 gradient transition-opacity duration-300 ease-in-out group-hover:opacity-0"></div>
+
+  {/* Content */}
+  <div className="relative flex flex-col gap-5 p-5">
+    <div>
+      <img src={quotes} alt="" />
+    </div>
+
+    <div className="text-white">
+      <p>
+        Money is only a tool. It will take you wherever you wish, but it will not replace you as the driver.
+      </p>
+    </div>
+
+    <div className="flex gap-3">
+      <div>
+        <img src={people01} alt="" />
+      </div>
+
+      <div>
+        <p className="text-white">Herman Jensen</p>
+        <p className="paraSize">Founder & Leader</p>
+      </div>
+    </div>
   </div>
-  <div className="text-white">
-    <p>
-      Money is only a tool. It will take you wherever you wish, but it will not replace you as the driver.
-    </p>
-  </div>
-
-<div className="flex gap-3">
-
-<div>
-    <img src={people01}  alt="" />
-</div>
-<div>
-<p className="text-white">Herman Jensen</p>
-<p className="paraSize">Founder & Leader</p>
 
 </div>
-</div>
 
-</div>
+
 
 <div className="flex flex-col gap-5 p-5 hover:gradient transition-colors ease-in-out duration-300 rounded-xl mb-7">
   <div >
