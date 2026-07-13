@@ -2,7 +2,7 @@ import React from 'react'
 
 function CTA() {
   return (
-    <section className="bg-primary paddingX">
+    <section className="bg-primary paddingX pb-10">
 
 <div className="flex  sm:flex-row flex-col items-center justify-center sm:justify-between gap-5 gradient py-10 paddingX rounded-xl">
   
