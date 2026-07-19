@@ -1,11 +1,37 @@
-import React from 'react'
+import React, { useRef } from 'react'
+import { useGSAP } from '@gsap/react';
 import discount from "../assets/Discount.svg"
 import Button from './Button'
 import robot from "../assets/robot.png"
+import gsap from 'gsap';
 function Hero() {
+
+const hero = useRef()
+
+useGSAP(()=>{
+const t1 = gsap.timeline({
+  defaults:{
+    opacity:0,
+   duration:1 ,
+   ease: "power2.out"
+  }
+})
+
+t1.from('.heading1',{
+  y:100
+})
+.from(".heading2", {
+  y: 100,
+})
+.from(".heading3", {
+  y: 100,
+});
+
+
+},{scope:hero})
   return (
   
-  <section className="bg-primary  md:px-15 px-6 py-10 gap-10  md:py-10 flex md:flex-row flex-col ">
+  <section ref={hero} className="bg-primary  md:px-15 px-6 py-10 gap-10  md:py-10 flex md:flex-row flex-col ">
     {/* content */}
 <div className="flex sm:flex-row flex-col gap-5 items-center w-[100%] md:w-[50%] ">
   <div className="flex flex-col gap-5">
@@ -19,12 +45,12 @@ function Hero() {
 
 <div>
   <p className="lg:text-[52px] md:text-[40px] text-[25px] font-semibold font-poppins" >
-   <span className="text-white">
+   <span   className="text-white heading1">
      THE NEXT 
      </span> <br/>
-     <span  className="bg-gradient-to-r bg-clip-text text-transparent from-secondary to-white">GENERATION</span>
+     <span  className="bg-gradient-to-r heading2 bg-clip-text text-transparent from-secondary to-white">GENERATION</span>
       <br />
-      <span className="text-white">
+      <span className="text-white heading3">
         PAYMENT METHOD
         </span> 
   </p>
