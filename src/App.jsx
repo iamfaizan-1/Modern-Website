@@ -1,6 +1,12 @@
 import React from 'react'
 
 import {Navbar,Billing,Business,Button,CardDeal,Clients,CTA, FeedbackCard,Footer,GetStarted,Hero,Stats,Testimonial} from './components'
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import gsap from 'gsap';
+
+
+gsap.registerPlugin(ScrollTrigger);
+
 
 function App() {
   return (

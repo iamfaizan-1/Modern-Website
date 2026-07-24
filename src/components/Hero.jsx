@@ -7,6 +7,9 @@ import gsap from 'gsap';
 function Hero() {
 
 const hero = useRef()
+const btn = useRef()
+const para = useRef()
+const imgRef = useRef()
 
 useGSAP(()=>{
 const t1 = gsap.timeline({
@@ -22,10 +25,28 @@ t1.from('.heading1',{
 })
 .from(".heading2", {
   y: 100,
-})
+},"-=0.4")
 .from(".heading3", {
   y: 100,
-});
+},"-=0.4")
+.from(para.current,{
+  y:120
+},"-=0.4")
+
+.from(btn.current,{
+  x:200,
+  rotation:360,
+},"-=0.4")
+.from(imgRef.current,{
+  y:-100,
+  ease:"back.inOut",
+  duration:1.5
+},"-=0.4")
+
+
+
+
+;
 
 
 },{scope:hero})
@@ -57,12 +78,12 @@ t1.from('.heading1',{
 </div>
 
 <div>
-  <p className="text-gray-400 md:text-[15px] text-[12px]">
+  <p ref={para} className="text-gray-400 md:text-[15px] text-[12px]">
     Our team experts uses a methodology to identify the credit cards most likely to fit your needs we examin annual percentage rates, annual feex
   </p>
 </div>
 </div>
-<div >
+<div ref={btn} >
   <Button/>
 </div>
 </div>
@@ -70,7 +91,7 @@ t1.from('.heading1',{
 {/* image */}
 
 <div className="md:w-[50%] w-[100%] flex justify-center items-center" >
-  <img className="w-[90%] h-[90%] object-contain relative  z-10" src={robot} width="100%"  alt="" />
+  <img ref={imgRef} className="w-[90%] h-[90%] object-contain relative  z-10" src={robot} width="100%"  alt="" />
 
 
 <div className="absolute z-0 top-0  w-[40%] h-[50%] " style={{
